@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <center>
+        <input type="number" id="InputBox">
+        <br>
+        <button onclick="DisplayTable()">Submit</button>
+    </center>
+    <script>
+        function DisplayTable() {
+            var number = document.getElementById("InputBox").value
+            for (var i = 1; i <= 10; i = i + 1) {
+                document.write(number + "*" + i + "=" + (number * i))
+                document.write("<br>")
+            }
+        }
+    </script>
+</body>
+
+</html>
